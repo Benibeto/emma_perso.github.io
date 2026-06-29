@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel Ramírez Hernández — Portafolio</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fuentes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styless.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio">
+      <span class="brand-bracket">&lt;</span>ER<span class="brand-bracket">/&gt;</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#inicio">inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#biografia">perfil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proyectos">prácticas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="inicio" class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7 order-2 order-lg-1">
+        <p class="eyebrow">registro_de_estudiante.db</p>
+        <h1 class="hero-title">Emmanuel<br>Ramírez Hernández</h1>
+        <p class="hero-subtitle">Estudiante de Ingeniería en Sistemas Computacionales</p>
+        <p class="hero-desc">
+          8vo semestre en el Instituto Tecnológico Superior de Tantoyuca. Enfocado en bases de datos
+          y resolución de problemas, con interés en aplicar las tecnologías disponibles para construir
+          soluciones funcionales.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary-custom">Ver prácticas</a>
+          <a href="#contacto" class="btn btn-outline-custom">Contactar</a>
+        </div>
+      </div>
+      <div class="col-lg-5 order-1 order-lg-2 text-center">
+        <div class="photo-frame mx-auto">
+          <img src="assets/emmanuel-square.jpeg" alt="Fotografía de Emmanuel Ramírez Hernández" class="profile-photo">
+          <div class="photo-tag">estado: <span class="tag-ok">activo</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ BIOGRAFÍA ============ -->
+<section id="biografia" class="section-bio">
+  <div class="container">
+    <p class="section-label">01 — perfil</p>
+    <h2 class="section-title">Sobre mí</h2>
+
+    <div class="row gy-4 mt-3">
+      <div class="col-lg-7">
+        <p class="bio-text">
+          Soy Emmanuel Ramírez Hernández, estudiante de Ingeniería en Sistemas Computacionales
+          cursando el 8vo semestre en el Instituto Tecnológico Superior de Tantoyuca. A lo largo
+          de la carrera me he enfocado especialmente en el diseño y gestión de bases de datos,
+          y en desarrollar una mentalidad orientada a la resolución de problemas: entender bien
+          el reto antes de escribir una sola línea de código.
+        </p>
+        <p class="bio-text">
+          Me interesa aprovechar al máximo las tecnologías disponibles para construir soluciones
+          prácticas y bien estructuradas, ya sea a nivel de datos, lógica o interfaz. Este portafolio
+          reúne las prácticas y proyectos que he desarrollado a lo largo del curso.
+        </p>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="data-card">
+          <p class="data-card-title">campos</p>
+          <dl class="data-list">
+            <div class="data-row">
+              <dt>institución</dt>
+              <dd>Instituto Tecnológico Superior de Tantoyuca</dd>
+            </div>
+            <div class="data-row">
+              <dt>carrera</dt>
+              <dd>Ingeniería en Sistemas Computacionales</dd>
+            </div>
+            <div class="data-row">
+              <dt>semestre</dt>
+              <dd>8vo</dd>
+            </div>
+            <div class="data-row">
+              <dt>área de interés</dt>
+              <dd>Bases de datos</dd>
+            </div>
+            <div class="data-row">
+              <dt>habilidad blanda</dt>
+              <dd>Resolución de problemas</dd>
+            </div>
+            <div class="data-row">
+              <dt>enfoque</dt>
+              <dd>Aplicación de tecnologías disponibles</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROYECTOS / PRÁCTICAS ============ -->
+<section id="proyectos" class="section-proyectos">
+  <div class="container">
+    <p class="section-label section-label-light">02 — galería</p>
+    <h2 class="section-title section-title-light">Prácticas del curso</h2>
+    <p class="section-intro">
+      Registro de las prácticas individuales desarrolladas durante el curso. Los enlaces se
+      habilitarán conforme cada práctica quede publicada.
+    </p>
+
+    <div class="table-shell mt-4">
+      <div class="table-header-row d-none d-md-flex">
+        <div class="col-id">id</div>
+        <div class="col-name">práctica</div>
+        <div class="col-status">estado</div>
+        <div class="col-link">enlace</div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">01</div>
+        <div class="col-name">Práctica 1</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">02</div>
+        <div class="col-name">Práctica 2</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">03</div>
+        <div class="col-name">Práctica 3</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">04</div>
+        <div class="col-name">Práctica 4</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">05</div>
+        <div class="col-name">Práctica 5</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+
+      <div class="practice-row">
+        <div class="col-id">06</div>
+        <div class="col-name">Práctica 6</div>
+        <div class="col-status"><span class="status-pill">pendiente</span></div>
+        <div class="col-link"><a href="#" class="link-btn" aria-disabled="true">abrir →</a></div>
+      </div>
+    </div>
+
+    <p class="table-note">
+      * Para activar un enlace, reemplaza el <code>href="#"</code> correspondiente en <code>index.html</code>
+      por la ruta o URL real de cada práctica.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONTACTO / FOOTER ============ -->
+<footer id="contacto" class="section-footer">
+  <div class="container">
+    <div class="row gy-4 align-items-center">
+      <div class="col-md-7">
+        <p class="footer-label">03 — contacto</p>
+        <h2 class="footer-title">Hablemos</h2>
+        <p class="footer-text">¿Tienes un proyecto, una duda o quieres revisar mis prácticas? Escríbeme.</p>
+      </div>
+      <div class="col-md-5 text-md-end">
+        <a href="mailto:emmanuel-tauro@hotmail.com" class="email-link">emmanuel-tauro@hotmail.com</a>
+      </div>
+    </div>
+    <hr class="footer-rule">
+    <p class="footer-meta">Emmanuel Ramírez Hernández — Ingeniería en Sistemas Computacionales — ITS Tantoyuca</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
